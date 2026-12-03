@@ -1,0 +1,18 @@
+README.md
+  h_08e8fbf1e47fda 1-54
+samples/etsy-listings-example.csv
+  h_08e8fbf1e47fda 1-3
+samples/jewelry-line-sheet.pdf
+  h_08e8fbf1e47fda 1-1294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "962a8def6141da2019ea4de81423fe56b2cf9635",
+  "prompts": {},
+  "humans": {
+    "h_08e8fbf1e47fda": {
+      "author": "yingjieapple2026-tech <353674210+yingjieapple2026-tech@users.noreply.github.com>"
+    }
+  }
+}
