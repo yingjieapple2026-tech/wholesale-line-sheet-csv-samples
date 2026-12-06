@@ -2,6 +2,10 @@
 
 Clean, anonymized sample CSV files, printable wholesale line sheet PDFs, and formula-ready Excel (`.xlsx`) buyer order forms for independent brands selling wholesale to boutiques and stockists.
 
+![LineSheetCraft walkthrough: upload Etsy CSV, apply 50% Keystone pricing, preview layouts, and export PDF catalog + auto-SUM Excel order form](assets/linesheetcraft-demo.gif)
+
+> **Browser-local workflow**: Drop your store CSV, configure wholesale pricing (`50% Keystone` or CSV column) and MOQ/case packs, preview print layouts (`Editorial`, `Grid`, `Price List`), and download both a print-ready PDF and an offline Excel order form (`Column J` -> `Column K` auto-SUM).
+
 ## What's Included
 
 | File | Description |
