@@ -1,0 +1,19 @@
+README.md
+  s_311ae315e72bf0::t_8769d1c109e372 3-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a58cd6000056fb03793de3d5053890046838caf5",
+  "prompts": {},
+  "sessions": {
+    "s_311ae315e72bf0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26457-4caa-7632-b06f-88699f19eb00",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yingjieapple2026-tech <353674210+yingjieapple2026-tech@users.noreply.github.com>"
+    }
+  }
+}
