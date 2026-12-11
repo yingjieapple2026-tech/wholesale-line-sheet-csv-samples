@@ -1,5 +1,9 @@
 # Wholesale Line Sheet CSV Samples & Buyer Order Form Templates
 
+![Preview of the sample Etsy CSV, the PDF catalog's gold fill pendant, and Excel quantities and formulas totaling $292.00](assets/wholesale-sample-preview.webp)
+
+The PDF excerpt comes from the sample export. The Excel excerpt shows four units of each finish, with the two line totals added by the workbook's SUM formula.
+
 Clean, anonymized sample CSV files, printable wholesale line sheet PDFs, and formula-ready Excel (`.xlsx`) buyer order forms for independent brands selling wholesale to boutiques and stockists.
 
 ![LineSheetCraft walkthrough: upload Etsy CSV, apply 50% Keystone pricing, preview layouts, and export PDF catalog + auto-SUM Excel order form](assets/linesheetcraft-demo.gif)
